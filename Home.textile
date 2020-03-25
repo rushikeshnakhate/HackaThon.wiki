@@ -3,6 +3,8 @@ create virtual environment
 2. source tutorial-env/bin/activate 
 3. pip freeze > requirements.txt
 4. pip install -r requirements.txt  ( user can install this when deployed on production )
+5. pip install behave 
+6. to add Gherkin language Support from pycharm install - Gherkin , File Type  - Please add *.feature
 
 
 
