@@ -5,6 +5,7 @@ create virtual environment
 4. pip install -r requirements.txt  ( user can install this when deployed on production )
 5. pip install behave 
 6. to add Gherkin language Support from pycharm install - Gherkin , File Type  - Please add *.feature
+7. in order to execute feature file from pycharm please follow steps in link "runBddFromPycharm":https://bbrauns1.wordpress.com/2016/12/14/how-to-use-python-beave-in-pycharm-community-edition/
 
 
 
