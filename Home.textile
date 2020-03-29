@@ -1,5 +1,4 @@
-https://github.com/rushikeshnakhate/HackaThon/issues/1
-
+"Issue - 1":https://github.com/rushikeshnakhate/HackaThon/issues/1
 
 1. python3 -m ven
 2. source tutorial-env/bin/activate 
